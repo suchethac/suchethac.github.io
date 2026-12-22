@@ -1,0 +1,11 @@
+{
+  "query": "author:\"Cooray, Suchetha\" AND (database:astronomy OR database:physics)",
+  "author_last_name": "Cooray",
+  "author_first_name": "Suchetha",
+  "exclude_bibcodes": [
+    "2005avss.conf...53C",
+    "2024NatCo..15..924S"
+  ],
+  "exclude_bibstems": ["AAS"],
+  "exclude_doctypes": ["abstract", "catalog", "erratum", "proposal"]
+}

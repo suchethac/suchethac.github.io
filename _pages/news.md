@@ -9,6 +9,8 @@ nav_order: 2
 
 <!-- {% include news.liquid %} -->
 <!-- ### Recent Updates -->
+- **2026/12/06** New arXiv preprint: "_Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection_" [arxiv:2612.09353](https://arxiv.org/abs/2612.09353)
+
 - **2026/11/13** Updated the SSP template repository with bug fixes and new alpha-enhanced templates, and rebuilt the DSPS set (nebular emission, extended FSPS list) with FSPS v4.0. Available at the <a href="/data/">Data</a> page.
 
 - **2026/11/05** New arXiv preprint: "_Is Morphology All You Need? Quantifying Imprints of Past Star Formation in the Present-Day Morphologies of Galaxies_" [arxiv:2611.07373](https://arxiv.org/abs/2611.07373)
@@ -44,6 +46,8 @@ nav_order: 2
 - **2024/05/01** Moved to Stanford University as a KIPAC Postdoctoral Fellow.
 
 - **2024/04/01** Moved to Nagoya University as a postdoctoral researcher.
+
+- **2023/06/15** New paper on photometric observations and period analysis of the SU UMa-type dwarf nova MASTER OT J004527.52+503213.8, published in JAAVSO. [arxiv:2303.14558](https://arxiv.org/abs/2303.14558)
 
 - **2023/04/01** Moved to National Astronomical Observatory of Japan as a JSPS PD Fellow.
 

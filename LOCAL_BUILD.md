@@ -120,6 +120,21 @@ This optimizes CSS files by removing unused classes.
 
 ---
 
+## Sync publications from ADS
+
+The publications page is rendered from `_bibliography/papers.bib`. `scripts/sync_ads_publications.py` compares that file with NASA ADS and adds papers that are not already listed.
+
+```bash
+export ADS_API_TOKEN=your-ads-token
+python3 -m unittest tests.test_sync_ads_publications -v
+python3 scripts/sync_ads_publications.py
+python3 scripts/sync_ads_publications.py --write
+```
+
+The dry run prints the papers it would add, remove, or upgrade. `--write` updates the bibliography and `_pages/news.md`. Filters live in `scripts/ads_publications.json`: AAS meeting abstracts, the 2005 face-detection record, and the RECOVERY Nature Communications record stay off the list. A new title gets a leading `*` when you are first or second author. Existing entries are left as they are, including a manual star such as ReplicationBench.
+
+The weekly workflow `.github/workflows/sync-publications.yml` runs the same script and opens a pull request. Add the repository secret `ADS_API_TOKEN` before the first scheduled run. GitHub Actions also needs permission to create pull requests.
+
 ## Additional Resources
 
 - Full installation guide: See `INSTALL.md`
