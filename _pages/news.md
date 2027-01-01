@@ -9,6 +9,8 @@ nav_order: 2
 
 <!-- {% include news.liquid %} -->
 <!-- ### Recent Updates -->
+- **2026/12/30** New arXiv preprint: "_A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference_" [arxiv:2612.49034](https://arxiv.org/abs/2612.49034)
+
 - **2026/12/06** New arXiv preprint: "_Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection_" [arxiv:2612.09353](https://arxiv.org/abs/2612.09353)
 
 - **2026/11/13** Updated the SSP template repository with bug fixes and new alpha-enhanced templates, and rebuilt the DSPS set (nebular emission, extended FSPS list) with FSPS v4.0. Available at the <a href="/data/">Data</a> page.
